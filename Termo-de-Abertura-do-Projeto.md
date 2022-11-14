@@ -1,0 +1,55 @@
+# Ensino Inteligente 📚
+## Termo de abertura do projeto
+
+### Escopo Macro do Projeto
+A plataforma a ser desenvolvida tem como seu principal objetivo facilitar o processo de aprendizado dos alunos, dentro dela os professores serão capazes de criar grupos da matéria, divulgar informações sobre a disciplina e criar testes. 
+
+***
+
+
+### Principais Stakeholders
+
+### 1) Desenvolvedores 
+
+* Emmanuel Dickson Teye
+* Luiz Miguel Bispo Costa de Oliveira 
+* Maycon Gorgonha de Castro 
+* Pedro Henrique Jaoulack de Carvalho 
+* Victor Mariano Leite Prado de Souza 
+
+### 2) Gerentes do Projeto
+
+* Antonio Luis Nunes Netto 
+* Gabriel Rodrigo Bezerra Araujo
+* Gustavo Pereira Pettine Monteiro  
+* João Pedro Jendiroba Paixão Corrêa
+
+### 3) Instituições de ensino, professores e alunos
+
+***
+
+## Business Case
+
+### 1. Sumário Executivo 
+Sabe-se que com o advento da pandemia de COVID 19, as instituições de ensino foram forçadas a aderir o ensino a distância e esse fenômeno possibilitou com que mesmo após a pandemia grandes instituições começassem a utilizar plataformas de EAD de forma definitiva, pois é uma forma, muitas das vezes, mais acessível, flexível e menos custosa para os alunos e professores. Dito isso, a plataforma “Ensino Inteligente” surge com a proposta de proporcionar uma maior comunicação entre professores e alunos, possibilitando também aplicação de tarefas acadêmicas de uma maneira mais flexível. 
+
+### 2. Benefícios
+
+* Possibilita mais comunicação entre alunos e professores. 
+* Software com proposta educacional. 
+* Mais dinamismo didático. 
+* Plataforma interativa e de fácil uso. 
+* Monitoramento dinâmico da situação dos alunos. 
+* Maior organização e gerenciamento de tarefas. 
+
+### 3. Riscos
+
+* Alta variedade de softwares com as mesmas características no mercado (competitividade). 
+    * Como teams, oferecido pela gigante Microsoft; 
+    * Como o Moodle, plataforma de ensino, com mais funcionalidades e de software livre, ou seja, gratuito; 
+* Problemas e bugs e estabilidade com o aumento do fluxo de clientes 
+* Dependendo do objetivo do cliente, outro software pode ser uma opção mais viável financeiramente. 
+* Pouca reputação no mercado (equipe de desenvolvedores iniciantes). 
+* Podem ocorrer problemas com a equipe, isto é, troca de desenvolvedores. 
+* Dependência de marketing para divulgação do software. 
+* Dependência alta da avaliação dos clientes para divulgação do software; 
