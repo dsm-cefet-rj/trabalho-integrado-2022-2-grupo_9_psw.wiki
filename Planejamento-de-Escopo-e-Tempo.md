@@ -1,2 +1,2 @@
 ## Estrutura Analítica do Projeto
-![](blob:https://web.whatsapp.com/21fad1b7-7af7-4dec-876e-0b44d542f15f)
+![WBS_GRUPO9_INCOMPLETO](https://user-images.githubusercontent.com/91768292/201698973-b89a6ebe-1190-4f47-ad65-5e344ec9734b.png)
