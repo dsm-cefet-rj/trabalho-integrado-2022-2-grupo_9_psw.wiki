@@ -1,5 +1,3 @@
-# Ensino Inteligente 📚
-## Termo de abertura do projeto
 
 ### Escopo Macro do Projeto
 A plataforma a ser desenvolvida tem como seu principal objetivo facilitar o processo de aprendizado dos alunos, dentro dela os professores serão capazes de criar grupos da matéria, divulgar informações sobre a disciplina e criar testes. 
