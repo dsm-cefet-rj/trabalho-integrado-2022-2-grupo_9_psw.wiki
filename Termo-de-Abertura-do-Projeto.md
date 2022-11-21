@@ -39,8 +39,31 @@ Sabe-se que com o advento da pandemia de COVID 19, as instituições de ensino f
 
 ### 3. Índice Custo-Benefício
 
+* IBC = 0,32 
 
+### 4. Período de Retorno
 
+onsiderando:  
+
+O investimento inicial de R$ 16.470,83; 
+
+Despesas mensais de R$ 2.200	 
+
+Concorrência com Teams, com a estrutura da Microsoft; 
+
+Concorrência com o Moodle, um software livre que tem mais funcionalidades, que a plataforma; 
+
+Taxa de novos clientes 15% primeiros 12 meses e 20% no restante dos meses; 
+
+Sendo 95% através de recomendações e 5% de anúncios; 
+
+Taxa de cancelamento 45% nos primeiros 12 meses e 30% no restante dos meses;  
+
+Com isso a receita mensal média foi por volta de R$ 1000,00 
+
+ 
+
+De acordo com as informações acima, aplicadas ao fluxo de caixa na planilha financeira, dentro dos 24 meses não se obteve Payback positivo. 
 
 ### 3. Benefícios
 
