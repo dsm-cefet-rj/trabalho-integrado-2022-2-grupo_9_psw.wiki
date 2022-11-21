@@ -64,8 +64,9 @@ Considerando:
  
 
 De acordo com as informações acima, aplicadas ao fluxo de caixa na planilha financeira, dentro dos 24 meses não se obteve Payback positivo. 
+[Clique aqui para ver mais detalhes da planilha financeira](https://cefetrjbr.sharepoint.com/:x:/s/TrabalhoIntegrado2022-2PSWeGPTI/ERsZFVcEqthMknPJ8YKrZVcBq_RkzxkKtHqXribUX-ereg?e=JC7Vak)
 
-### 3. Benefícios
+### 5. Benefícios
 
 * Possibilita mais comunicação entre alunos e professores. 
 * Software com proposta educacional. 
@@ -74,7 +75,7 @@ De acordo com as informações acima, aplicadas ao fluxo de caixa na planilha fi
 * Monitoramento dinâmico da situação dos alunos. 
 * Maior organização e gerenciamento de tarefas. 
 
-### 4. Riscos
+### 6. Riscos
 
 * Alta variedade de softwares com as mesmas características no mercado (competitividade). 
     * Como teams, oferecido pela gigante Microsoft; 
