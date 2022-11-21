@@ -28,6 +28,6 @@ Caso necessário, uma reunião poderá ser feita para a gerência poder esclarec
 
 
 # Planilha de Riscos
-[Clique Aqui!](https://cefetrjbr.sharepoint.com/:x:/s/TrabalhoIntegrado2022-2PSWeGPTI/ERBG70G_3tdHtIJWFxGxKZcBRNc_jscmP9nafqGs4FTV1Q?e=z4Iunf)
+[Clique Aqui!](https://cefetrjbr.sharepoint.com/:x:/s/TrabalhoIntegrado2022-2PSWeGPTI/ERBG70G_3tdHtIJWFxGxKZcBRNc_jscmP9nafqGs4FTV1Q?e=z4Iunf)👈
 
  
