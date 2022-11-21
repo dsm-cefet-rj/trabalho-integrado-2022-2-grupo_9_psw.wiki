@@ -27,7 +27,7 @@ Caso necessário, uma reunião poderá ser feita para a gerência poder esclarec
 * Github, usado para fazer o versionamento dos códigos dos desenvolvedores e para verificar se os desenvolvedores estão dando “commits” dos códigos. 
 
 
-# Planilha de Riscos
+# Planilha de Orçamento
 [Clique Aqui!](https://cefetrjbr.sharepoint.com/:x:/s/TrabalhoIntegrado2022-2PSWeGPTI/ERBG70G_3tdHtIJWFxGxKZcBRNc_jscmP9nafqGs4FTV1Q?e=z4Iunf)👈
 
  
