@@ -31,7 +31,18 @@ A plataforma a ser desenvolvida tem como seu principal objetivo facilitar o proc
 ### 1. Sumário Executivo 
 Sabe-se que com o advento da pandemia de COVID 19, as instituições de ensino foram forçadas a aderir o ensino a distância e esse fenômeno possibilitou com que mesmo após a pandemia grandes instituições começassem a utilizar plataformas de EAD de forma definitiva, pois é uma forma, muitas das vezes, mais acessível, flexível e menos custosa para os alunos e professores. Dito isso, a plataforma “Ensino Inteligente” surge com a proposta de proporcionar uma maior comunicação entre professores e alunos, possibilitando também aplicação de tarefas acadêmicas de uma maneira mais flexível. 
 
-### 2. Benefícios
+
+### 2. VPL(Valor Presente Líquido)
+
+![image](https://user-images.githubusercontent.com/91768292/202952437-ca3b58cd-8a59-4a7e-9c5b-345b720d43f4.png)
+
+
+### 3. Índice Custo-Benefício
+
+
+
+
+### 3. Benefícios
 
 * Possibilita mais comunicação entre alunos e professores. 
 * Software com proposta educacional. 
@@ -40,7 +51,7 @@ Sabe-se que com o advento da pandemia de COVID 19, as instituições de ensino f
 * Monitoramento dinâmico da situação dos alunos. 
 * Maior organização e gerenciamento de tarefas. 
 
-### 3. Riscos
+### 4. Riscos
 
 * Alta variedade de softwares com as mesmas características no mercado (competitividade). 
     * Como teams, oferecido pela gigante Microsoft; 
