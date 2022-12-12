@@ -14,6 +14,8 @@
 
 | Nº do risco | Descrição do risco identificado | Probabilidade | Tempo | Custo | Plano de mitigação | 
 | :---: | :---: | :---: | :---: | :---: | :---: | 
+| 1 | Falha na comunicação entre as equipes | >20% | 2-5 dias | 125-312R$ | Discussão da atualização de novidades ou conflitos do projeto por meio do plano de comunicação. | 
+
 
 
 [Clique Aqui!](https://cefetrjbr.sharepoint.com/:x:/s/TrabalhoIntegrado2022-2PSWeGPTI/EZzJCSQeV1hLsQwp8QWfPzYBF3cEVf8-qtdXQi8Qp9mqNw?e=lpPEg4)👈
