@@ -12,4 +12,8 @@
 
 ## Plano de Riscos
 
+| Nº do risco | Descrição do risco identificado | Probabilidade | Tempo | Custo | Plano de mitigação | 
+| :---: | :---: | :---: | :---: | :---: | :---: | 
+
+
 [Clique Aqui!](https://cefetrjbr.sharepoint.com/:x:/s/TrabalhoIntegrado2022-2PSWeGPTI/EZzJCSQeV1hLsQwp8QWfPzYBF3cEVf8-qtdXQi8Qp9mqNw?e=lpPEg4)👈
