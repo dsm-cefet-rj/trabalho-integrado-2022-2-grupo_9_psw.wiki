@@ -19,5 +19,5 @@
 
 
 
-[Clique Aqui!](https://cefetrjbr.sharepoint.com/sites/TrabalhoIntegrado2022-2PSWeGPTI/Documentos%20Compartilhados/Forms/AllItems.aspx?id=%2Fsites%2FTrabalhoIntegrado2022%2D2PSWeGPTI%2FDocumentos%20Compartilhados%2FGrupo%209%2FEnsino%20Inteligente%2Epdf&parent=%2Fsites%2FTrabalhoIntegrado2022%2D2PSWeGPTI%2FDocumentos%20Compartilhados%2FGrupo%209&p=true&ga=1)
+[Para ver o pdf clique aqui!](https://cefetrjbr.sharepoint.com/sites/TrabalhoIntegrado2022-2PSWeGPTI/Documentos%20Compartilhados/Forms/AllItems.aspx?id=%2Fsites%2FTrabalhoIntegrado2022%2D2PSWeGPTI%2FDocumentos%20Compartilhados%2FGrupo%209%2FEnsino%20Inteligente%2Epdf&parent=%2Fsites%2FTrabalhoIntegrado2022%2D2PSWeGPTI%2FDocumentos%20Compartilhados%2FGrupo%209&p=true&ga=1)
 
