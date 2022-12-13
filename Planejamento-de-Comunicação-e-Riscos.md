@@ -6,7 +6,7 @@
 | Aceitação das novidades do projeto(gerencial) realizado presencialmente com o PO | Gerentes do projeto | Sala de aula (Apresentação) | Semanal | Em aula | PO | 
 | Aceitação das novidades do projeto (técnica) realizado presencialmente com o PO | Os desenvolvedores | Sala de aula (Apresentação) | Semanal | Em aula | PO | 
 
-[Clique Aqui!](https://cefetrjbr.sharepoint.com/:x:/s/TrabalhoIntegrado2022-2PSWeGPTI/EXJGlDEQjA5BgrlTxhNmCe0B0fiEpPB2gvwc0KUki3bn7w?e=O1lhft)👈
+[Para ver a planilha clique Aqui!](https://cefetrjbr.sharepoint.com/:x:/s/TrabalhoIntegrado2022-2PSWeGPTI/EXJGlDEQjA5BgrlTxhNmCe0B0fiEpPB2gvwc0KUki3bn7w?e=O1lhft)👈
 
 
 
@@ -21,4 +21,4 @@
 
 
 
-[Clique Aqui!](https://cefetrjbr.sharepoint.com/:x:/s/TrabalhoIntegrado2022-2PSWeGPTI/EZzJCSQeV1hLsQwp8QWfPzYBF3cEVf8-qtdXQi8Qp9mqNw?e=lpPEg4)👈
+[Para ver a planilha clique Aqui!](https://cefetrjbr.sharepoint.com/:x:/s/TrabalhoIntegrado2022-2PSWeGPTI/EZzJCSQeV1hLsQwp8QWfPzYBF3cEVf8-qtdXQi8Qp9mqNw?e=lpPEg4)👈
