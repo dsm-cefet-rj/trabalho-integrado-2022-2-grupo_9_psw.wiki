@@ -77,7 +77,6 @@ Riscos |   | GER |   | 443,65
   |   |   |   |  
 Custo total de tarefas |   | GERAL | 259 | R$ 15.289,48
 
-
-[Clique Aqui!](https://cefetrjbr.sharepoint.com/:x:/s/TrabalhoIntegrado2022-2PSWeGPTI/ERBG70G_3tdHtIJWFxGxKZcBRNc_jscmP9nafqGs4FTV1Q?e=z4Iunf)👈
+[Para ver a planilha clique aqui!](https://cefetrjbr.sharepoint.com/:x:/s/TrabalhoIntegrado2022-2PSWeGPTI/ERBG70G_3tdHtIJWFxGxKZcBRNc_jscmP9nafqGs4FTV1Q?e=z4Iunf)👈
 
  
